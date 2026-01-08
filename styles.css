@@ -1,0 +1,43 @@
+.ai-comment-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 8px;
+  height: 32px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  border-radius: 4px;
+  color: #666;
+  font-weight: 600;
+  font-family: -apple-system, system-ui, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "Fira Sans", Ubuntu, Oxygen, "Oxygen Sans", Cantarell, "Droid Sans", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Lucida Grande", Helvetica, Arial, sans-serif;
+  font-size: 1.2rem; /* Decreased font size */
+  margin-left: 4px;
+  transition: background-color 0.167s;
+}
+
+.ai-comment-btn:hover {
+  background-color: rgba(0, 0, 0, 0.08);
+  color: rgba(0, 0, 0, 0.9);
+}
+
+.ai-comment-btn svg {
+  margin-right: 4px;
+  fill: currentColor;
+  margin-top: 4px;
+}
+
+.ai-comment-btn.loading {
+  opacity: 0.7;
+  cursor: wait;
+}
+
+/* Dark mode support if LinkedIn is in dark mode */
+@media (prefers-color-scheme: dark) {
+  .ai-comment-btn {
+    color: #e8e6df; /* LinkedIn dark mode text color */
+  }
+  .ai-comment-btn:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+  }
+}
